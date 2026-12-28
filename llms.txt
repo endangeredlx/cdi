@@ -4,7 +4,7 @@
 
 ## Organization Details
 - Full Name: Crew Development Institute (CDI)
-- Website: https://cdi-global.org
+- Website: https://www.cdi-global.org
 - Type: 501(c)(3) Nonprofit Organization
 - EIN: 41-4211056
 - Founded: 2026

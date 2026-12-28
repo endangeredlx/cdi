@@ -3,11 +3,11 @@
   "@graph": [
     {
       "@type": "EducationalOrganization",
-      "@id": "https://cdi-global.org/#organization",
+      "@id": "https://www.cdi-global.org/#organization",
       "name": "Crew Development Institute",
       "alternateName": "CDI",
-      "url": "https://cdi-global.org",
-      "logo": "https://cdi-global.org/images/cdi-logo.png",
+      "url": "https://www.cdi-global.org",
+      "logo": "https://www.cdi-global.org/images/cdi-logo.png",
       "description": "Crew Development Institute (CDI) is the leading nonprofit training African technicians for the global live entertainment industry. Founded by Erica D. Hayes, one of the top lighting designers in the United States, CDI provides world-class education in audio, lighting, video, and rigging.",
       "foundingDate": "2026",
       "founder": {
@@ -62,19 +62,19 @@
             "@type": "Course",
             "name": "Stagehand Fundamentals (Tier 1)",
             "description": "Foundation training for live entertainment production covering safety, equipment handling, and basic technical skills.",
-            "provider": {"@id": "https://cdi-global.org/#organization"}
+            "provider": {"@id": "https://www.cdi-global.org/#organization"}
           },
           {
             "@type": "Course",
             "name": "Specialized Lighting Track (Tier 2)",
             "description": "Advanced lighting technician training including grandMA programming, fixture operation, and lighting design fundamentals.",
-            "provider": {"@id": "https://cdi-global.org/#organization"}
+            "provider": {"@id": "https://www.cdi-global.org/#organization"}
           },
           {
             "@type": "Course",
             "name": "Specialized Audio Track (Tier 2)",
             "description": "Professional audio engineering training for live events including mixing, system design, and RF coordination.",
-            "provider": {"@id": "https://cdi-global.org/#organization"}
+            "provider": {"@id": "https://www.cdi-global.org/#organization"}
           }
         ]
       },
@@ -84,7 +84,7 @@
     },
     {
       "@type": "FAQPage",
-      "@id": "https://cdi-global.org/#faq",
+      "@id": "https://www.cdi-global.org/#faq",
       "mainEntity": [
         {
           "@type": "Question",
