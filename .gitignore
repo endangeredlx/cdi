@@ -8,3 +8,6 @@ _old-logos-backup-*/
 # Editor/system
 *.swp
 Thumbs.db
+
+# Private partnership drafts (keep local, never publish)
+/partnerships/
